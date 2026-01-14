@@ -1,0 +1,5 @@
+{
+  "name": "GenAI History Viewer",
+  "description": "A responsive AI image generation history viewer with an adaptive details modal.",
+  "requestFramePermissions": []
+}
